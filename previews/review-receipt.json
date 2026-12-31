@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 73024,
-    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-urea-recovery\\dist\\skid-mod-urea-recovery.10d",
+    "path": "\\/?/<workspace>/poiesis/skid-mod-urea-recovery/dist/skid-mod-urea-recovery.10d",
     "sha256": "f4e5aff8e1587ce9ef4095243dea0b316e358a1c14a75e7020bd4394e0a7438c"
   },
   "textures": {

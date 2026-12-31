@@ -1,7 +1,7 @@
 {
   "slug": "skid-mod-urea-recovery",
   "root_kind": "poiesis",
-  "local_path": "C:\\github\\poiesis\\skid-mod-urea-recovery",
+  "local_path": "<workspace>\poiesis\\skid-mod-urea-recovery",
   "target_github_repo": "https://github.com/qualia-poiesis/skid-mod-urea-recovery",
   "family_id": "modular_iso20_skid",
   "batch_wave": "Wave 5 — ISO-20 Modular Skids & Synfuel Process Twins",
