@@ -19,7 +19,7 @@
       0.9900000095367432,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 4.68863582611084,
     "screen_space_ao_available": true,
@@ -60,16 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 73024,
-    "path": "\\/?/<workspace>/poiesis/skid-mod-urea-recovery/dist/skid-mod-urea-recovery.10d",
-    "sha256": "f4e5aff8e1587ce9ef4095243dea0b316e358a1c14a75e7020bd4394e0a7438c"
+    "bytes": 80960,
+    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-urea-recovery\\dist\\skid-mod-urea-recovery.10d",
+    "sha256": "57fd86de800459f8abc4039b2c69686728df42741e7f94672a4b03ee46365d6f"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/skid-mod-urea-recovery.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\skid-mod-urea-recovery\\dist\\skid-mod-urea-recovery.hmc",
+    "hmc_sha256": "cb92e6d75cdc1bed66009579a84028f58e267aa3c5009060016a9ac2f26ade62",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 316183,
+      "bytes": 685737,
       "camera_distance_applied": 4.68863582611084,
       "camera_distance_requested": 4.68863582611084,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "24652660aea52f37d19c96a92f1526e746824f1081c4d1e06b4c131fa67a8074",
-      "width": 2048
+      "height": 768,
+      "sha256": "f17bc45e32e9cf688dcb3728d7a5ad22dd537e244d6a3f8323edfbe3be527187",
+      "width": 768
     },
     {
-      "bytes": 209231,
+      "bytes": 676076,
       "camera_distance_applied": 4.68863582611084,
       "camera_distance_requested": 4.68863582611084,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "ce91cbc2e73b2e861cfb6d0d0a60b7459cc1d57d3bb052870c93660a1bb6a693",
-      "width": 2048
+      "height": 768,
+      "sha256": "e3404c5d41db88f07d01bb99c2dbe221bd54a9b71c3c380f03056a80518c82a9",
+      "width": 768
     },
     {
-      "bytes": 232134,
+      "bytes": 680403,
       "camera_distance_applied": 4.68863582611084,
       "camera_distance_requested": 4.68863582611084,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "def283a348060f4a281cf68a5a0260a9591d83e13fe4f4dd682412ae712b3517",
-      "width": 2048
+      "height": 768,
+      "sha256": "87b54d161eb2a88d2c2ed7a16bce4c70d4dbfa33fb08ee50ed428fc26fc655a4",
+      "width": 768
     }
   ]
 }
